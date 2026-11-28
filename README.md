@@ -1,2 +1,2 @@
-# Relationall-Database-Design
+# Relational-Database-Design
 Work on relational database
